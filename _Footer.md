@@ -1,1 +1,1 @@
-Revature Big Data cohort @ 020413
+Revature Big Data Cohort @ 020413
