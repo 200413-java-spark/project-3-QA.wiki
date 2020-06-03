@@ -1,0 +1,1 @@
+![Revature Logo](https://coursereport-s3-production.global.ssl.fastly.net/rich/rich_files/rich_files/2437/s300/revaturelogo.jpg)
