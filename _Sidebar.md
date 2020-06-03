@@ -1,1 +1,1 @@
-![Revature Logo](https://coursereport-s3-production.global.ssl.fastly.net/rich/rich_files/rich_files/2437/s300/revaturelogo.jpg)
+![Revature Logo](https://mms.businesswire.com/media/20200429005562/en/788394/23/revature-logo.jpg)
