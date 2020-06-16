@@ -1,21 +1,15 @@
-Class Streamer
+Class Serverapiapp
 Main Method:
-Loads Config File.
-Loads Kafka Producer With Config File.
-Parses The Csv Into Json.
-Reads Data Into Kafka Producer.
+Initiates Spring Boot.
 
-Class Databaseutil
-Class For Database Methods.
+Class Countyvsoilproductionbyyearservice
+Contains Countyvsoilproductionbyyear Methods To Retrieve Data From Database.
 
-Class Appproperties
-Class that possesses static methods for accessing a properties file.
+Interface Countyvsoilproductionbyyearrepo
+Interface That Possesses Jpa Methods
 
-Class P3producer
-Loads Properties Config Into Kafka Properties.
+Class Countyvsoilproductionbyyearmodel
+Model For Countyvsoilproductionbyyear Data.
 
-Class Inputfilereader
-Class Possesses File Reading Methods.
-
-Class Parser
-Class Possesses Methods To Parse Csv To Json
+Class Countyvsoilproductionbyyearcontroller
+Creates Json Api For Jpa Methods.
