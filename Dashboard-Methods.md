@@ -1,35 +1,35 @@
-## Class Countyvsoilproductionbyyearservice
+## Class CountyVsOilProductionByYearService
 
-### Findall()
-Returns All Countyvsoilproductionbyyear Data From Postgressql Database.
+### FindAll()
+Returns All CountyVsOilProductionByYear Data From Postgressql Database.
 
-### Findbyid(Int Id)
-Returns Countyvsoilproductionbyyear Data By Id.
+### FindById(Int Id)
+Returns CountyVsOilProductionByYear Data By Id.
 
-### Findbycounty(String County)
-Returns Countyvsoilproductionbyyear Data By County.
+### FindByCounty(String County)
+Returns CountyVsOilProductionByYear Data By County.
 
-### Findbyyear(Int Year)
-Returns Countyvsoilproductionbyyear Data By Year
+### FindByYear(Int Year)
+Returns CountyVsOilProductionByYear Data By Year
 
-### Findbyoilproductiongreaterthanequal(Double Oilproduction)
-Returns Countyvsoilproductionbyyear Data By User Input.
+### FindByOilOProductionGreaterThanEqual(Double Oilproduction)
+Returns CountyVsOilProductionByYear Data By User Input.
 
-### Findbyoilproductionlessthanequal(Double Oilproduction)
-Returns Countyvsoilproductionbyyear Data By User Input.
+### FindByOilProductionLessThanEqual(Double Oilproduction)
+Returns CountyVsOilProductionByYear Data By User Input.
 
 ***
 
-## Interface Countyvsoilproductionbyyearrepo
+## Interface CountyVsOilProductionByYearRepo
 
-### Findbycounty(String County)
-Returns Countyvsoilproductionbyyear Data By County.
+### FindByCounty(String County)
+Returns CountyVsOilProductionByYear Data By County.
 
-### Findbyyear(Int Year)
-Returns Countyvsoilproductionbyyear Data By Year
+### FindByYear(Int Year)
+Returns CountyVsOilProductionByYear Data By Year
 
-### Findbyoilproductiongreaterthanequal(Double Oilproduction)
-Returns Countyvsoilproductionbyyear Data By User Input.
+### FindByOilProductioGreaterThanEqual(Double Oilproduction)
+Returns CountyVsOilProductionByYear Data By User Input.
 
-### Findbyoilproductionlessthanequal(Double Oilproduction)
-Returns Countyvsoilproductionbyyear Data By User Input.
+### FindByOilProductionLessThanEqual(Double Oilproduction)
+Returns CountyVsOilProductionByYear Data By User Input.
