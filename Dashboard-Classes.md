@@ -1,15 +1,29 @@
-Class Serverapiapp
+# Class Serverapiapp
+
 Main Method:
+
 Initiates Spring Boot.
 
-Class Countyvsoilproductionbyyearservice
+***
+
+## Class Countyvsoilproductionbyyearservice
+
 Contains Countyvsoilproductionbyyear Methods To Retrieve Data From Database.
 
-Interface Countyvsoilproductionbyyearrepo
-Interface That Possesses Jpa Methods
+***
 
-Class Countyvsoilproductionbyyearmodel
+## Interface Countyvsoilproductionbyyearrepo
+
+Interface That Possesses JPA Methods
+
+***
+
+## Class Countyvsoilproductionbyyearmodel
+
 Model For Countyvsoilproductionbyyear Data.
 
-Class Countyvsoilproductionbyyearcontroller
-Creates Json Api For Jpa Methods.
+***
+
+## Class Countyvsoilproductionbyyearcontroller
+
+Creates JSON API For JPA Methods.
