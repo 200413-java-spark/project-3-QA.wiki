@@ -1,8 +1,5 @@
-Class Serverapiapp
-Main Method:
-Initiates Spring Boot.
-
 Class Countyvsoilproductionbyyearservice
+
 Findall()
 Returns All Countyvsoilproductionbyyear Data From Postgressql Database.
 
@@ -20,6 +17,8 @@ Returns Countyvsoilproductionbyyear Data By User Input.
 
 Findbyoilproductionlessthanequal(Double Oilproduction)
 Returns Countyvsoilproductionbyyear Data By User Input.
+
+***
 
 Interface Countyvsoilproductionbyyearrepo
 Findbycounty(String County)
