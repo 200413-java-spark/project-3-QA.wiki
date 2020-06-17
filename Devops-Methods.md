@@ -1,36 +1,49 @@
-Class Databaseutil
-Getconnection()
+## Class Databaseutil
+
+### Getconnection()
+
 Creates Jdbc Connection.
 
-Closeconnection(Connection Connection)
+### Closeconnection(Connection Connection)
+
 Closes Jdbc Connection.
 
-Class Appproperties
-Loadproperties()
+***
+
+## Class Appproperties
+
+### Loadproperties()
 Loads Properties File From Classpath.
 
-Class P3producer
-Send(String Topic, List<string> Msgs)
+***
+
+## Class P3producer
+
+### Send(String Topic, List<string> Msgs)
 Initializes And Processes Producer Records.
 
-Close()
+### Close()
 Closes Producer Connection.
 
-Class Inputfilereader
-Execute(String Inputfilepath, String Outputfilepath, Int Linelimit, Int Seconds)
-Reads The File Into Json Parser
+***
 
-Readfile()
-Reads Csv And Writes To Kafka
+## Class Inputfilereader
 
-Processnextline()
-Processes The Next Line Of The Csv.
+### Execute(String Inputfilepath, String Outputfilepath, Int Linelimit, Int Seconds)
+Reads The File Into JSON Parser
 
+### Readfile()
+Reads CSV And Writes To Kafka
 
-Class Parser
-Read(Int N)
-Writes Csv Into A Json Object
+### Processnextline()
+Processes The Next Line Of The CSV.
 
-Close()
+***
+
+## Class Parser
+
+### Read(Int N)
+Writes CSV Into A JSON Object
+
+### Close()
 Closes File Reader
-
