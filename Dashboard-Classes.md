@@ -1,4 +1,4 @@
-# Class Serverapiapp
+# Class ServerApiApp
 
 Main Method:
 
@@ -6,24 +6,24 @@ Initiates Spring Boot.
 
 ***
 
-## Class Countyvsoilproductionbyyearservice
+## Class CountyVsOilProductionByYearService
 
 Contains Countyvsoilproductionbyyear Methods To Retrieve Data From Database.
 
 ***
 
-## Interface Countyvsoilproductionbyyearrepo
+## Interface CountyVsOilProductionByYearRepo
 
 Interface That Possesses JPA Methods
 
 ***
 
-## Class Countyvsoilproductionbyyearmodel
+## Class CountyVsOilProductionByYearModel
 
 Model For Countyvsoilproductionbyyear Data.
 
 ***
 
-## Class Countyvsoilproductionbyyearcontroller
+## Class CountyVsOilProductionByYearController
 
 Creates JSON API For JPA Methods.
