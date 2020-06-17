@@ -1,4 +1,4 @@
-Class Streamer
+## Class Streamer
 
 Main Method:
 
@@ -9,30 +9,30 @@ Main Method:
 
 ***
 
-Class Databaseutil
+## Class Databaseutil
 
 Class For Database Methods.
 
 ***
 
-Class Appproperties
+## Class Appproperties
 
 Class that possesses static methods for accessing a properties file.
 
 ***
 
-Class P3producer
+## Class P3producer
 
 Loads Properties Config Into Kafka Properties.
 
 ***
 
-Class Inputfilereader
+## Class Inputfilereader
 
 Class Possesses File Reading Methods.
 
 ***
 
-Class Parser
+## Class Parser
 
 Class Possesses Methods To Parse CSV To JSON
