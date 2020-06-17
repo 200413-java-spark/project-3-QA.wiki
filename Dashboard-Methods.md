@@ -1,35 +1,35 @@
 ## Class Countyvsoilproductionbyyearservice
 
-Findall()
+### Findall()
 Returns All Countyvsoilproductionbyyear Data From Postgressql Database.
 
-Findbyid(Int Id)
+### Findbyid(Int Id)
 Returns Countyvsoilproductionbyyear Data By Id.
 
-Findbycounty(String County)
+### Findbycounty(String County)
 Returns Countyvsoilproductionbyyear Data By County.
 
-Findbyyear(Int Year)
+### Findbyyear(Int Year)
 Returns Countyvsoilproductionbyyear Data By Year
 
-Findbyoilproductiongreaterthanequal(Double Oilproduction)
+### Findbyoilproductiongreaterthanequal(Double Oilproduction)
 Returns Countyvsoilproductionbyyear Data By User Input.
 
-Findbyoilproductionlessthanequal(Double Oilproduction)
+### Findbyoilproductionlessthanequal(Double Oilproduction)
 Returns Countyvsoilproductionbyyear Data By User Input.
 
 ***
 
 ## Interface Countyvsoilproductionbyyearrepo
 
-Findbycounty(String County)
+### Findbycounty(String County)
 Returns Countyvsoilproductionbyyear Data By County.
 
-Findbyyear(Int Year)
+### Findbyyear(Int Year)
 Returns Countyvsoilproductionbyyear Data By Year
 
-Findbyoilproductiongreaterthanequal(Double Oilproduction)
+### Findbyoilproductiongreaterthanequal(Double Oilproduction)
 Returns Countyvsoilproductionbyyear Data By User Input.
 
-Findbyoilproductionlessthanequal(Double Oilproduction)
+### Findbyoilproductionlessthanequal(Double Oilproduction)
 Returns Countyvsoilproductionbyyear Data By User Input.
